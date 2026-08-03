@@ -1,5 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import portrait from "@/assets/hady-portrait.jpeg.asset.json";
+import { ShareBar } from "@/components/ShareBar";
+
 import {
   Phone,
   Mail,
@@ -140,6 +142,8 @@ function Index() {
                 <CalendarDays className="h-4 w-4 text-accent" /> تاريخ الميلاد: 01/01/1977
               </span>
             </div>
+            <ShareBar />
+
           </div>
         </div>
       </header>
