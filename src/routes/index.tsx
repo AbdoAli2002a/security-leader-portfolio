@@ -142,6 +142,8 @@ function Index() {
                 <CalendarDays className="h-4 w-4 text-accent" /> تاريخ الميلاد: 01/01/1977
               </span>
             </div>
+            <ShareBar />
+
           </div>
         </div>
       </header>
