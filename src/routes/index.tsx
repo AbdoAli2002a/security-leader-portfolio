@@ -108,7 +108,7 @@ function Index() {
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_85%_10%,var(--color-accent)/25%,transparent_55%)]" />
         <div className="relative mx-auto flex max-w-5xl flex-col items-center gap-8 px-6 py-14 sm:flex-row sm:items-end">
           <img
-            src={portrait.url}
+            src={portrait}
             alt="صورة اللواء هادي محمد زكريا مرسي"
             className="h-44 w-36 rounded-xl border-2 border-accent/60 object-cover shadow-xl"
           />
