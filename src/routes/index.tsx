@@ -1,5 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import portrait from "@/assets/hady-portrait.jpeg.asset.json";
+import { ShareBar } from "@/components/ShareBar";
+
 import {
   Phone,
   Mail,
